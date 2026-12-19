@@ -66,7 +66,7 @@
     <img src="https://aspen.eccouncil.org/Content/Badges/CertifiedBadges/CEHPRACTICAL_5FB43496785F.png" width="120" alt="Certified Ethical Hacker">
   </a>
   <a href="https://www.credly.com/badges/fde8f307-205f-480e-9a47-f6cc0813871d/email" target="_blank">
-    <img src="https://images.credly.com/size/680x680/images/YOUR_SPLUNK_BADGE_ID/image.png" width="120" alt="Splunk Core Certified User">
+    <img src="https://assets.stickpng.com/images/629b450a95f79dc9fa7256f1.png" width="120" alt="Splunk Core Certified User">
   </a>
 </div>
 
