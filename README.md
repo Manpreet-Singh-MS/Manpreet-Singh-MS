@@ -68,7 +68,7 @@
   <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/splunk/ffffff">
       <source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/splunk/000000">
-      <img alt="Splunk Core Certified User" src="https://cdn.simpleicons.org/splunk/000000" width="80">
+      <img alt="Splunk Core Certified User" src="https://cdn.simpleicons.org/splunk/000000" width="120">
   </picture>
 </div>
 
