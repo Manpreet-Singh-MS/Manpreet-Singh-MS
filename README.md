@@ -6,7 +6,7 @@
 
 ---
 
-## 🎯 Senior Engineer @ Onix
+## 🎯 Technical Lead @ Onix
 
 > Architecting scalable infrastructure | Automating deployment pipelines | Bridging DevOps & Development
 
