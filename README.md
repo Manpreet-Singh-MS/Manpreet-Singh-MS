@@ -10,7 +10,7 @@
 
 > Architecting scalable infrastructure | Automating deployment pipelines | Bridging DevOps & Development
 
-<p align="center">
+<p align="left">
   <a href="https://www.linkedin.com/in/manpreet-singh-ms/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
