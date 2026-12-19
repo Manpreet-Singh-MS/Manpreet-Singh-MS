@@ -10,7 +10,7 @@
 
 > Architecting scalable infrastructure | Automating deployment pipelines | Bridging DevOps & Development
 
-<p align="left">
+<p align="center">
   <a href="https://www.linkedin.com/in/manpreet-singh-ms/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
@@ -57,7 +57,7 @@
 </table>
 
 ### 🏆 Certifications & Achievements
-<div align="center">
+<div align="left">
   <a href="https://www.credly.com/earner/earned/badge/e87e65a5-375c-4101-99a2-c642d2620f35" target="_blank">
     <img src="https://images.credly.com/size/680x680/images/71c579e0-51fd-4247-b493-d2fa8167157a/image.png" width="120" alt="Professional Cloud Architect Certification">
   </a>
