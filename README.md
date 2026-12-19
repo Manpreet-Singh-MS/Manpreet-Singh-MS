@@ -57,7 +57,11 @@
 </table>
 
 ### 🏆 Certifications & Achievements
-
+<div align="center">
+  <a href="https://www.credly.com/earner/earned/badge/e87e65a5-375c-4101-99a2-c642d2620f35" target="_blank">
+    <img src="https://images.credly.com/size/680x680/images/71c579e0-51fd-4247-b493-d2fa8167157a/image.png" width="120" alt="Professional Cloud Architect Certification">
+  </a>
+</div>
 <div align="center">
   <a href="https://aspen.eccouncil.org/VerifyBadge?&type=certification&a=NFVfcyak54tFou0re1YnmTsnsb/U1QbYmYNd9hnbdOY=" target="_blank">
     <img src="https://aspen.eccouncil.org/Content/Badges/CertifiedBadges/CEHPRACTICAL_5FB43496785F.png" width="120" alt="Certified Ethical Hacker">
