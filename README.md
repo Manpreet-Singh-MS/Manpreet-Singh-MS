@@ -65,10 +65,11 @@
   <a href="https://aspen.eccouncil.org/VerifyBadge?&type=certification&a=NFVfcyak54tFou0re1YnmTsnsb/U1QbYmYNd9hnbdOY=" target="_blank">
     <img src="https://aspen.eccouncil.org/Content/Badges/CertifiedBadges/CEHPRACTICAL_5FB43496785F.png" width="120" alt="Certified Ethical Hacker">
   </a>
-  <a href="https://www.credly.com/badges/fde8f307-205f-480e-9a47-f6cc0813871d/email" target="_blank">
-    <img src="https://cdn.simpleicons.org/splunk/000000#gh-light-mode-only" width="120" alt="Splunk Core Certified User">
-    <img src="https://cdn.simpleicons.org/splunk/ffffff#gh-dark-mode-only" width="120" alt="Splunk Core Certified User">
-  </a>
+  <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/splunk/ffffff">
+      <source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/splunk/000000">
+      <img alt="Splunk Core Certified User" src="https://cdn.simpleicons.org/splunk/000000" width="80">
+  </picture>
 </div>
 
 ---
